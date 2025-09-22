@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "Id": 1,
+      "Amount": 25.67,
+      "Date": "2010-09-22T05:06:01.7816926Z",
+      "Description": "This is a purchase"
+    },
+    {
+      "Id": 2,
+      "Amount": 33.74,
+      "Date": "2023-09-22T05:06:01.7816926Z",
+      "Description": "This is a purchase"
+    },
+    {
+      "Id": 3,
+      "Amount": 1200.00,
+      "Date": "2024-09-22T05:06:01.7816926Z",
+      "Description": "This is a purchase"
+    },
+    {
+      "Id": 4,
+      "Amount": 10.98,
+      "Date": "2025-09-22T05:06:01.7816926Z",
+      "Description": "This is a purchase"
+    }
+  ]
+}
